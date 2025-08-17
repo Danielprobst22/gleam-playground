@@ -1,0 +1,12 @@
+
+// '/Users/daniel/Library/Application Support/Code/User/settings.json'
+
+{
+    "files.autoSave": "afterDelay",
+    "terminal.integrated.tabs.location": "left",
+    "explorer.confirmDelete": false,
+    "explorer.confirmPasteNative": false,
+    "editor.fontSize": 13,
+    "terminal.integrated.fontSize": 13,
+    "terminal.integrated.lineHeight": 1.2
+}
